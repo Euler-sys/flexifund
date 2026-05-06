@@ -25,7 +25,7 @@ const Navbar = () => {
             </svg>
           </div>
           <span className="text-xl font-bold text-white select-none">
-            CashNest Loan Service
+            FlexiFund Loan Service
           </span>
         </Link>
 

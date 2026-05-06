@@ -30,7 +30,7 @@ const HeroSection = () => {
 
           {/* TITLE */}
           <h1 className="text-4xl md:text-6xl font-bold leading-tight tracking-tight text-gray-900 max-w-3xl mx-auto">
-            CashNest Loan Service — Personal Loans That Work for
+            FlexiFund Loan Service — Personal Loans That Work for
             <span className="text-amber-400"> Real People</span>
           </h1>
 

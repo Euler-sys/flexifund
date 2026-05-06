@@ -51,15 +51,15 @@ const Advantages = () => {
       <div className="max-w-5xl mx-auto text-center">
         {/* TITLE */}
         <h2 className="inline-flex items-center justify-center gap-2 text-2xl font-semibold px-4 py-2 rounded-full mb-6 bg-yellow-400/90 text-black shadow-sm mx-auto">
-          CashNest Loan Service Advantages
+          FlexiFund Loan Service Advantages
         </h2>
 
         {/* DESCRIPTION */}
         <p className="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto mb-12 leading-relaxed">
           Built to Remove Financial Barriers <br />
           Traditional lenders turn away millions of qualified borrowers every
-          year over technicalities. We built CashNest Loan Service to fix that —
-          permanently.
+          year over technicalities. We built FlexiFund Loan Service to fix that
+          — permanently.
         </p>
 
         {/* GRID */}

@@ -7,7 +7,7 @@ const steps = [
   {
     number: "02",
     title: "We match your loan",
-    desc: "CashNest Loan Service separately funds twice the loan amount from our resources.",
+    desc: "FlexiFund Loan Service separately funds twice the loan amount from our resources.",
   },
   {
     number: "03",
@@ -39,7 +39,7 @@ const GivingBack = () => {
 
           {/* DESCRIPTION */}
           <p className="text-lg md:text-xl text-gray-700 mb-10 leading-relaxed">
-            At CashNest Loan Service, approving your loan is only half the
+            At FlexiFund Loan Service, approving your loan is only half the
             story. We commit an equal amount from our own resources to
             supporting families in crisis.
           </p>

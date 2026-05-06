@@ -22,7 +22,7 @@ export default function Footer() {
             </div>
 
             <span className="text-xl font-bold text-white select-none">
-              CashNest Loan Service
+              FlexiFund Loan Service
             </span>
           </div>
 
@@ -101,7 +101,7 @@ export default function Footer() {
         <div>
           <h3 className="font-semibold mb-4">Contact</h3>
           <ul className="space-y-2 text-sm">
-            <li>support@CashNest Loan Service.com</li>
+            <li>support@FlexiFund Loan Service.com</li>
             <li>1-888-555-0100</li>
             <li>24/7 Live Chat Support</li>
             <li>Nationwide Coverage</li>
@@ -111,7 +111,7 @@ export default function Footer() {
 
       {/* BOTTOM */}
       <div className="border-t border-white/20 mt-10 pt-6 text-sm text-center space-y-3">
-        <p>© 2019–2026 CashNest Loan Service. All rights reserved.</p>
+        <p>© 2019–2026 FlexiFund Loan Service. All rights reserved.</p>
 
         <div className="flex flex-wrap justify-center gap-4 text-sm">
           <a href="#" className="hover:text-white/80">
@@ -128,7 +128,7 @@ export default function Footer() {
         <p className="max-w-3xl mx-auto text-xs leading-relaxed opacity-90">
           APR ranges from 5.99% to 24.99%. Loan amounts from $1,000 to $80,000.
           Repayment terms 12–60 months. All loans subject to credit approval.
-          CashNest Loan Service Financial Corp, NMLS #195624.
+          FlexiFund Loan Service Financial Corp, NMLS #195624.
         </p>
       </div>
     </footer>
